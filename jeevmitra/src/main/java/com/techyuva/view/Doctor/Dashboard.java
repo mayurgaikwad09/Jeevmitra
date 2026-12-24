@@ -31,7 +31,18 @@ import java.util.function.Predicate;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-public class Ui extends Application {
+public class Dashboard extends Application {
+
+     Scene sc;
+
+    public  Dashboard(Scene sc ){
+        this.sc=sc;
+
+    }
+
+    
+     public static String currentUser;
+     public static Stage primaryStage;
 
     private BorderPane root;
     private VBox sidebar;
@@ -47,30 +58,64 @@ public class Ui extends Application {
     private Image logoImage;
     private boolean logoImageTried = false;
 
+    // @Override
+    // public void start(Stage stage) {
+
+    //     root = new BorderPane();
+    //     contentArea = new StackPane();
+    //     doctorDashboard = new DoctorDashboard();
+
+    //     createSidebar();
+
+    //     root.setLeft(sidebar);
+    //     root.setCenter(contentArea);
+
+    //     showDashboard();
+
+    //     Scene scene = new Scene(root, 1200, 750);
+
+    //     stage.setTitle("JeevMitra - Pet Care Management System");
+    //     stage.setScene(scene);
+    //     stage.setMinWidth(900);
+    //     stage.setMinHeight(600);
+    //     stage.setMaximized(true);
+    //     stage.show();
+    // }
     @Override
-    public void start(Stage stage) {
+public void start(Stage stage) {
+    primaryStage = stage;
+    initializeDashboard();
+}
 
-        root = new BorderPane();
-        contentArea = new StackPane();
-        doctorDashboard = new DoctorDashboard();
+private void initializeDashboard() {
 
-        createSidebar();
+    root = new BorderPane();
+    contentArea = new StackPane();
+    doctorDashboard = new DoctorDashboard();
 
-        root.setLeft(sidebar);
-        root.setCenter(contentArea);
+    createSidebar();
 
-        showDashboard();
+    root.setLeft(sidebar);
+    root.setCenter(contentArea);
 
-        Scene scene = new Scene(root, 1200, 750);
+    showDashboard();
 
-        stage.setTitle("JeevMitra - Pet Care Management System");
-        stage.setScene(scene);
-        stage.setMinWidth(900);
-        stage.setMinHeight(600);
-        stage.setMaximized(true);
-        stage.show();
-    }
+    Scene scene = new Scene(root, 1200, 750);
 
+    primaryStage.setTitle("JeevMitra - Pet Care Management System");
+    primaryStage.setScene(scene);
+    primaryStage.setMinWidth(900);
+    primaryStage.setMinHeight(600);
+    primaryStage.setMaximized(true);
+    primaryStage.show();
+}
+
+public void openDashboard(Stage stage) {
+
+    primaryStage = stage;
+
+    initializeDashboard();
+}
     // ---------------- IMAGE HELPERS ----------------
 
     /**
@@ -640,7 +685,7 @@ public class Ui extends Application {
 
     // ---------------- DASHBOARD ----------------
 
-    private void showDashboard() {
+    public void showDashboard() {
 
         root.setLeft(sidebar);
 

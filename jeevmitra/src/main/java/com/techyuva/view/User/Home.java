@@ -23,6 +23,12 @@ import javafx.scene.text.Text;
 import javafx.stage.Stage;
 
 public class Home extends Application {
+    Scene sc;
+
+    public  Home(Scene sc ){
+        this.sc=sc;
+
+    }
 
     public static Stage primaryStage;
     public static String currentUser = "Mayur";   // dusryacha login page pude ithe user cha naav set karel
