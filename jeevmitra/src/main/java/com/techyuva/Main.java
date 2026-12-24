@@ -1,4 +1,4 @@
-
+ 
 //package com.techyuva;
 package com.techyuva;
 import com.techyuva.view.User.Home;
@@ -19,6 +19,6 @@ public class Main {
         System.out.println("Welcome To Jeev Mitra");
         System.out.println("Welcomeeeee");
 
-        Application.launch(LoginPage.class, args);
+        Application.launch(Home.class, args);
     }
 }

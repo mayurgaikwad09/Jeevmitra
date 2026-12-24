@@ -1,31 +1,31 @@
 
-# Java compiled files
-*.class
+# # Java compiled files
+# *.class
 
-# Maven build folder
-target/
-**/target/
+# # Maven build folder
+# target/
+# **/target/
 
-# Logs
-*.log
+# # Logs
+# *.log
 
-# VS Code settings
-.vscode/
+# # VS Code settings
+# .vscode/
 
-# IntelliJ IDEA
-.idea/
-*.iml
+# # IntelliJ IDEA
+# .idea/
+# *.iml
 
-# Eclipse
-.project
-.classpath
-.settings/
+# # Eclipse
+# .project
+# .classpath
+# .settings/
 
-# Operating system files
-.DS_Store
-Thumbs.db
-desktop.ini
+# # Operating system files
+# .DS_Store
+# Thumbs.db
+# desktop.ini
 
-# Temporary files
-*.tmp
-*.swp
+# # Temporary files
+# *.tmp
+# *.swp
